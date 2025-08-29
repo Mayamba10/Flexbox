@@ -1,0 +1,34 @@
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;  
+}
+nav{
+    display: flex;
+    justify-content: center;
+}
+.teacher-info{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+footer{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+#videos{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+#teachers{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
